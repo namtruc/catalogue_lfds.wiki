@@ -84,7 +84,7 @@ Si le nom ES/FR est different, les 2 seront ecrit pour eviter certaines erreurs 
 Promo manquante cote francais 
 
 ***
-####Code 12
+#### Code 12
 Promo manquante cote espagnol
 
 ***
