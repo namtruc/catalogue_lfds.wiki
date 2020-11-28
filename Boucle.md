@@ -1,5 +1,3 @@
-# Boucle
-
 Nettoyage fichier ES 	
 - supression des produits si prix et ref vides	
 - supression de ligne si désignation produit vide		
